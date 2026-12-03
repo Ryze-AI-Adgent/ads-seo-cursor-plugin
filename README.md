@@ -38,6 +38,8 @@ You can review performance in each ad platform, or [connect Ryze in Cursor](http
 
 **In Grok Bot:** [Ryze AI](https://www.get-ryze.ai/) is a built-in connector. Open **Connect Apps**, search `Ryze AI`, click **Add**, sign in and pick your workspaces. No custom MCP server needed. [Grok Bot guide →](https://www.get-ryze.ai/grok?utm_source=github&utm_content=cursor-plugin) · [Step-by-step with screenshots →](https://help.get-ryze.ai/grok/connect)
 
+**In Hermes Agent:** `hermes plugins install Ryze-AI-Adgent/ads-seo-cursor-plugin#hermes`, then `hermes plugins enable ryze-ai` and `hermes mcp login ryze-ai`. [Hermes package and skills →](hermes/README.md)
+
 **In Cursor:**
 
 Open **Cursor › Settings › MCP › Add new MCP server**. Select `http` and enter this URL:
