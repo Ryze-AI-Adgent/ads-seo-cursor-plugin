@@ -2,10 +2,10 @@
   "name": "ryze-ai",
   "displayName": "Ryze AI: Google Ads, Meta Ads, SEO",
   "version": "1.3.1",
-  "description": "Connect Google Ads and Meta Ads, then pull GA4, Search Console, and SEO/GEO/AEO in the same workspace. Audit campaigns and rankings, find wasted spend, inspect indexing, track AI-referral traffic, and report paid + organic performance — one connector for ads and search, not ads-only.",
+  "description": "Connect Google Ads and Meta Ads, then pull GA4, Search Console, and SEO/GEO/AEO in the same workspace. Audit campaigns and rankings, find wasted spend, inspect indexing, track AI-referral traffic, and report paid + organic performance. one connector for ads and search, not ads-only.",
   "author": { "name": "Ryze AI", "email": "hello@get-ryze.ai", "url": "https://www.get-ryze.ai" },
   "homepage": "https://www.get-ryze.ai",
-  "repository": "https://github.com/Ryze-AI-Adgent/cursor-plugin",
+  "repository": "https://github.com/Ryze-AI-Adgent/ryze-ads-seo-cursor-plugin",
   "license": "MIT",
   "keywords": [
     "seo",

@@ -1,0 +1,48 @@
+{
+  "id": "P02",
+  "title": "Weekly Google Ads spend",
+  "prompt": "Check last week's ad spend.",
+  "left_title": "Google Ads export",
+  "right_title": "Cursor + Ryze AI",
+  "left_steps": [
+    "Set the same seven-day date range",
+    "Export the campaign report",
+    "Add the campaign spend"
+  ],
+  "right_steps": [
+    "Connect Google Ads once",
+    "Ask Cursor for the seven-day total"
+  ],
+  "left_note": "Two sample campaign rows.",
+  "right_note": "Documented read path. Result is illustrative.",
+  "right_kind": "documented",
+  "result_title": "Seven-day campaign spend",
+  "rows": [
+    [
+      "Brand",
+      "$120"
+    ],
+    [
+      "Search",
+      "$180"
+    ],
+    [
+      "Total",
+      "$300"
+    ]
+  ],
+  "evidence": "README.md; .cursor-plugin/plugin.json; mcp.json",
+  "icon": "googleads.png",
+  "left_action": "files",
+  "files": [
+    "campaign-spend.csv"
+  ],
+  "left_origin": "Google Ads · export",
+  "left_target": "Spreadsheet",
+  "left_button": "Sum campaign spend",
+  "right_actor": "Cursor",
+  "right_state": "Google Ads connected",
+  "right_button": "Read last 7 days",
+  "right_progress": "Reading sample campaign report…",
+  "right_done": "Sample total · $300"
+}
