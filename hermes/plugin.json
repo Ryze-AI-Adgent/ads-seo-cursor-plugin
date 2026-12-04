@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ryze-ai",
+  "version": "1.0.0",
+  "description": "Analyze and manage Google Ads, Meta Ads, GA4, Search Console and SEO through the hosted Ryze AI MCP server. Audit campaigns, find wasted spend, review search performance and apply approved changes.",
+  "author": { "name": "Ryze AI", "email": "hello@get-ryze.ai", "url": "https://www.get-ryze.ai" },
+  "homepage": "https://www.get-ryze.ai",
+  "repository": "https://github.com/Ryze-AI-Adgent/ads-seo-cursor-plugin",
+  "license": "MIT",
+  "keywords": ["ryze", "marketing", "google-ads", "meta-ads", "ga4", "search-console", "seo", "shopify", "ppc", "marketing-analytics", "mcp"]
+}
