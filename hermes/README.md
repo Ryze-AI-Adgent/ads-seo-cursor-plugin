@@ -42,7 +42,7 @@ The MCP server provides the live tools: reporting for the ad platforms you conne
 
 ## Disclosure
 
-- Write tools create and edit real ad campaigns and site content in the accounts you connected. They can spend your ad budget. Tools carry read-only and destructive annotations and the skills tell the agent to confirm every change with you first; that confirmation is enforced by the skill instructions, not by Hermes.
+- Write tools create and edit real ad campaigns and site content in the accounts you connected. They can spend your ad budget. Tools carry read-only and destructive annotations and the skills tell the agent to confirm every change with you first; the package also declares the server `untrusted`, so Hermes asks before each write-capable tool call and refuses them in unattended runs unless you choose to always allow a tool.
 - Tool arguments and the data of the accounts you authorized are sent to Ryze AI's server. Platform API calls (Google, Meta and others) happen on Ryze AI's side.
 - Tool calls need a Ryze AI plan or trial. Ad spend is billed by the ad platforms, not by Ryze AI.
 
