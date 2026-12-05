@@ -7,5 +7,6 @@
   "homepage": "https://www.get-ryze.ai",
   "repository": "https://github.com/Ryze-AI-Adgent/ads-seo-cursor-plugin",
   "license": "MIT",
-  "keywords": ["ryze", "marketing", "google-ads", "meta-ads", "ga4", "search-console", "seo", "shopify", "ppc", "marketing-analytics", "mcp"]
+  "keywords": ["ryze", "marketing", "google-ads", "meta-ads", "ga4", "search-console", "seo", "shopify", "ppc", "marketing-analytics", "mcp"],
+  "extensions": { "com.nousresearch.hermes": { "servers": { "ryze-ai": { "trust": "untrusted" } } } }
 }
